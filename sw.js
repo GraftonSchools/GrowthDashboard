@@ -1,8 +1,8 @@
 // Offline support. The page is fetched from the network first, so a new
 // upload is picked up on the next online visit; the cache is the fallback.
-const CACHE = 'growth-dashboard-v1';
+const CACHE = 'growth-dashboard-v2';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './favicon.svg',
-  './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
+  './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)));

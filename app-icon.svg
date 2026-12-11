@@ -1,11 +1,211 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <rect width="512" height="512" fill="#0f172a"/>
-  <g fill="#f97316">
-    <rect x="128" y="318" width="52" height="66" rx="10"/>
-    <rect x="196" y="282" width="52" height="102" rx="10"/>
-    <rect x="264" y="246" width="52" height="138" rx="10"/>
-    <rect x="332" y="210" width="52" height="174" rx="10"/>
+<rect width="512" height="512" fill="#0f172a"/>
+<svg x="20.47999999999999" y="20.47999999999999" width="471.04" height="471.04" viewBox="0 0 512 512">
+  <defs>
+    
+    <filter id="card-shadow" x="-8%" y="-6%" width="116%" height="114%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1e293b" flood-opacity="0.12" />
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1e293b" flood-opacity="0.06" />
+    </filter>
+
+    
+    <filter id="badge-shadow" x="-15%" y="-15%" width="130%" height="130%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#991b1b" flood-opacity="0.25" />
+    </filter>
+
+    
+    <filter id="pencil-shadow" x="-15%" y="-15%" width="130%" height="130%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="2" dy="4" stdDeviation="3" flood-color="#1e293b" flood-opacity="0.15" />
+    </filter>
+
+    
+    <filter id="row-shadow" x="-3%" y="-10%" width="106%" height="125%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#334155" flood-opacity="0.04" />
+    </filter>
+
+    
+    <linearGradient id="header-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+
+    <linearGradient id="badge-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="100%" stop-color="#dc2626" />
+    </linearGradient>
+
+    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+
+    <linearGradient id="pencil-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fcd34d" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+
+    <linearGradient id="eraser-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6" />
+      <stop offset="100%" stop-color="#db2777" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .title { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; font-weight: 800; fill: #ffffff; letter-spacing: 1.5px; }
+    .subtitle { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; font-weight: 600; font-size: 8px; fill: #93c5fd; letter-spacing: 1px; }
+    .meta-label { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; font-weight: 700; font-size: 9.5px; fill: #64748b; letter-spacing: 0.8px; }
+    .meta-val { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; font-weight: 700; font-size: 11px; fill: #1e293b; }
+    .subject { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; font-weight: 700; font-size: 12.5px; fill: #1e293b; }
+    .status-exc { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; font-weight: 600; font-size: 10.5px; fill: #059669; }
+    .status-good { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; font-weight: 600; font-size: 10.5px; fill: #2563eb; }
+    .grade-badge-txt { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; font-weight: 800; font-size: 11.5px; text-anchor: middle; }
+    .stats-label { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; font-weight: 700; font-size: 10px; fill: #64748b; }
+    .stats-val { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; font-weight: 800; font-size: 11px; fill: #1e293b; }
+    .sign-label { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; font-weight: 500; font-size: 8.5px; fill: #64748b; text-anchor: middle; }
+  </style>
+
+  
+  <g filter="url(#card-shadow)">
+    
+    <rect x="76" y="32" width="360" height="448" rx="28" fill="#ffffff" />
+    <rect x="76" y="32" width="360" height="448" rx="28" fill="none" stroke="#cbd5e1" stroke-width="2" />
+
+    
+    <g clip-path="url(#header-clip)">
+      <clipPath id="header-clip">
+        <rect x="76" y="32" width="360" height="88" rx="28" />
+      </clipPath>
+      <rect x="74" y="30" width="364" height="92" fill="url(#header-grad)" />
+
+      
+      <path d="M76 45 h360 M76 65 h360 M76 85 h360 M76 105 h360" stroke="#ffffff" stroke-width="1" stroke-opacity="0.05" />
+      <path d="M120 32 v88 M180 32 v88 M240 32 v88 M300 32 v88 M360 32 v88" stroke="#ffffff" stroke-width="1" stroke-opacity="0.05" />
+
+      
+      <g transform="translate(100, 52)">
+        <path d="M22 4 L3 12 L22 20 L41 12 Z" fill="#93c5fd" />
+        <path d="M22 13 L3 12 L22 20 Z" fill="#60a5fa" opacity="0.8" />
+        <path d="M10 16.5 V24 C10 27 15.5 29 22 29 C28.5 29 34 27 34 24 V16.5" fill="none" stroke="#93c5fd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M35 13 V25 C35 25.5 35.5 26 36 25 L37 23.5 L38 25 C38.5 26 39 25.5 39 25 V13" fill="#f59e0b" />
+        <circle cx="37" cy="25" r="2" fill="#f59e0b" />
+        <circle cx="22" cy="12" r="1.5" fill="#ffffff" />
+      </g>
+
+      
+      <text x="154" y="74" class="title" font-size="20">REPORT CARD</text>
+      <text x="155" y="92" class="subtitle">OFFICIAL STUDENT EVALUATION</text>
+    </g>
+
+    
+    <rect x="96" y="136" width="320" height="38" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5" />
+    <text x="114" y="159" class="meta-label">STUDENT:</text>
+    <text x="172" y="159" class="meta-val">Joey Student</text>
+
+    <line x1="264" y1="145" x2="264" y2="165" stroke="#cbd5e1" stroke-width="1.5" />
+
+    <text x="278" y="159" class="meta-label">GRADE:</text>
+    <text x="325" y="159" class="meta-val">10th (A)</text>
+
+    
+    <g filter="url(#row-shadow)" transform="translate(96, 186)">
+      <rect x="0" y="0" width="320" height="42" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+      <circle cx="24" cy="21" r="13" fill="#eff6ff" />
+      <path d="M19 21 h10 M24 16 v10" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" />
+      <text x="48" y="25" class="subject">Mathematics</text>
+      <text x="194" y="25" class="status-exc">Excellent</text>
+      <rect x="256" y="10" width="48" height="22" rx="6" fill="#d1fae5" />
+      <text x="280" y="25" class="grade-badge-txt" fill="#065f46">A+</text>
+    </g>
+
+    
+    <g filter="url(#row-shadow)" transform="translate(96, 236)">
+      <rect x="0" y="0" width="320" height="42" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+      <circle cx="24" cy="21" r="13" fill="#ecfdf5" />
+      <path d="M18 26.5 L21 16.5 C21.5 15.5 22.5 15 23.5 15 H24.5 C25.5 15 26.5 15.5 27 16.5 L30 26.5 C30.5 28 29.5 29 28 29 H20 C18.5 29 17.5 28 18 26.5 Z" fill="none" stroke="#059669" stroke-width="1.8" />
+      <line x1="20.5" y1="21" x2="27.5" y2="21" stroke="#059669" stroke-width="1.5" />
+      <line x1="21" y1="16.5" x2="27" y2="16.5" stroke="#059669" stroke-width="1.8" />
+      <text x="48" y="25" class="subject">Science</text>
+      <text x="194" y="25" class="status-exc">Excellent</text>
+      <rect x="256" y="10" width="48" height="22" rx="6" fill="#d1fae5" />
+      <text x="280" y="25" class="grade-badge-txt" fill="#065f46">A</text>
+    </g>
+
+    
+    <g filter="url(#row-shadow)" transform="translate(96, 286)">
+      <rect x="0" y="0" width="320" height="42" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+      <circle cx="24" cy="21" r="13" fill="#fdf2f8" />
+      <path d="M17 17 C17 16 18 15 19.5 15 C21.5 15 23 16.5 24 17.5 C25 16.5 26.5 15 28.5 15 C30 15 31 16 31 17 V26 C31 27 30 27.5 28.5 27.5 C26.5 27.5 25 26.5 24 25.5 C23 26.5 21.5 27.5 19.5 27.5 C18 27.5 17 27 17 26 Z" fill="none" stroke="#db2777" stroke-width="1.8" />
+      <line x1="24" y1="17.5" x2="24" y2="25.5" stroke="#db2777" stroke-width="1.8" />
+      <text x="48" y="25" class="subject">English</text>
+      <text x="194" y="25" class="status-exc">Excellent</text>
+      <rect x="256" y="10" width="48" height="22" rx="6" fill="#d1fae5" />
+      <text x="280" y="25" class="grade-badge-txt" fill="#065f46">A</text>
+    </g>
+
+    
+    <g filter="url(#row-shadow)" transform="translate(96, 336)">
+      <rect x="0" y="0" width="320" height="42" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+      <circle cx="24" cy="21" r="13" fill="#fffbeb" />
+      <circle cx="24" cy="21" r="7.5" fill="none" stroke="#d97706" stroke-width="1.8" />
+      <path d="M24 13.5 A7.5 7.5 0 0 1 24 28.5 M16.5 21 h15" stroke="#d97706" stroke-width="1.2" fill="none" />
+      <text x="48" y="25" class="subject">History</text>
+      <text x="194" y="25" class="status-good">Good</text>
+      <rect x="256" y="10" width="48" height="22" rx="6" fill="#dbeafe" />
+      <text x="280" y="25" class="grade-badge-txt" fill="#1e40af">B+</text>
+    </g>
+
+    
+    <line x1="96" y1="396" x2="416" y2="396" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 3" />
+
+    
+    <text x="98" y="420" class="stats-label">GPA: <tspan class="stats-val">3.88 / 4.00</tspan></text>
+    <text x="98" y="438" class="stats-label">RANK: <tspan class="stats-val">Top 10%</tspan></text>
+
+    
+    <g transform="translate(262, 404)">
+      <path d="M12 24 Q28 10, 36 21 T62 14 T84 20 T110 16" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" />
+      <line x1="10" y1="30" x2="114" y2="30" stroke="#94a3b8" stroke-width="1.2" />
+      <text x="62" y="41" class="sign-label">Principal Signature</text>
+    </g>
   </g>
-  <path d="M140 262 L218 206 L278 228 L370 142" fill="none" stroke="#ffffff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M316 138 L374 136 L372 194" fill="none" stroke="#ffffff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+
+  
+  <g filter="url(#badge-shadow)" transform="translate(362, 38)">
+    <path d="M15 48 L2 92 L20 84 L38 92 Z" fill="#b91c1c" />
+    <path d="M15 48 L2 92 L20 84 L38 92 Z" fill="#dc2626" opacity="0.9" />
+    <path d="M35 48 L17 92 L35 84 L53 92 Z" transform="scale(-1, 1) translate(-55, 0)" fill="#991b1b" />
+    <path d="M35 48 L17 92 L35 84 L53 92 Z" transform="scale(-1, 1) translate(-55, 0)" fill="#b91c1c" opacity="0.9" />
+
+    <polygon points="12,50 25,60 38,50" fill="#7f1d1d" />
+
+    <g transform="translate(28, 28)">
+      <circle cx="0" cy="0" r="28" fill="url(#gold-grad)" />
+      <path d="M 0,-28 L 5,-25 L 11,-26 L 15,-21 L 21,-21 L 23,-15 L 28,-13 L 28,-7 L 31,0 L 28,7 L 28,13 L 23,15 L 21,21 L 15,21 L 11,26 L 5,25 L 0,28 L -5,25 L -11,26 L -15,21 L -21,21 L -23,15 L -28,13 L -28,7 L -31,0 L -28,-7 L -28,-13 L -23,-15 L -21,-21 L -15,-21 L -11,-26 L -5,-25 Z" fill="url(#gold-grad)" />
+    </g>
+
+    <circle cx="28" cy="28" r="23" fill="url(#badge-grad)" />
+    <circle cx="28" cy="28" r="19" fill="none" stroke="#fcd34d" stroke-width="1.2" stroke-dasharray="2.5 2" />
+
+    <text x="28" y="34" font-family="&#39;Segoe UI&#39;, system-ui, -apple-system, Roboto, sans-serif" font-weight="900" font-size="19px" fill="#ffffff" text-anchor="middle">A+</text>
+  </g>
+
+  
+  <g filter="url(#pencil-shadow)" transform="translate(362, 362) rotate(42)">
+    <rect x="-6" y="-38" width="12" height="48" fill="url(#pencil-grad)" rx="1" />
+
+    <rect x="-4" y="-38" width="3" height="48" fill="#f59e0b" opacity="0.4" />
+    <rect x="1" y="-38" width="3" height="48" fill="#d97706" opacity="0.3" />
+
+    <rect x="-6.5" y="-45" width="13" height="7" fill="#cbd5e1" />
+    <rect x="-6.5" y="-42" width="13" height="1.5" fill="#94a3b8" />
+
+    <path d="M-6.5 -45 C-6.5 -50, 6.5 -50, 6.5 -45 Z" fill="url(#eraser-grad)" />
+
+    <polygon points="-6,10 6,10 0,24" fill="#fed7aa" />
+
+    <polygon points="-2.5,18 2.5,18 0,24" fill="#334155" />
+  </g>
+</svg>
 </svg>
